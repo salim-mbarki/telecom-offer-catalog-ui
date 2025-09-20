@@ -1,0 +1,12 @@
+import { bootstrapApplication } from '@angular/platform-browser';
+
+import { App } from './app/app';
+import { registerLocaleData } from '@angular/common';
+import localeFrTN from '@angular/common/locales/fr-TN';
+
+registerLocaleData(localeFrTN);
+
+import { appConfig } from './app/app.config';
+
+bootstrapApplication(App, appConfig)
+  .catch((err) => console.error(err));
